@@ -9,3 +9,5 @@ echo "🐚 Shell: $SHELL"
 echo "📦 Homebrew: $(brew --version | head -n1)"
 echo "🔖 Version: 1.0"
 echo "🔁 Workflow triggered by push"
+echo "💥 This line will break the script"
+exit 1
